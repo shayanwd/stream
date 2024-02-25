@@ -3,9 +3,9 @@
   "private": true,
   "version": "0.0.0",
   "scripts": {
-    "dev": "vite",
+    "dev": "node init && vite",
     "tw": "npx tailwindcss -i ./src/index.css -o ./src/output.css --watch",
-    "build": "vite build",
+    "build": "node init && vite build",
     "preview": "vite preview"
   },
   "dependencies": {
